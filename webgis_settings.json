@@ -1,0 +1,120 @@
+{
+  "_meta": {
+    "version": 1,
+    "project": "Unnamed",
+    "saved_at": "2026-07-13T10:56:18",
+    "output_dir": "C:\\Users\\ADMIN\\Desktop\\WebGIS_Export"
+  },
+  "output_dir": "C:\\Users\\ADMIN\\Desktop\\WebGIS_Export",
+  "webgis_settings": {
+    "name": "WebGIS",
+    "subtitle": "Ứng dụng quản lý cơ sở dữ liệu bản đồ",
+    "icon_url": "",
+    "icon_local_path": "",
+    "gemini_api_key": "",
+    "name_font": "inherit",
+    "name_size": 16,
+    "name_bold": true,
+    "name_italic": false,
+    "name_color": "#ffffff",
+    "sub_font": "inherit",
+    "sub_size": 11,
+    "sub_bold": false,
+    "sub_italic": false,
+    "sub_color": "#e0f2fe",
+    "web_theme": "light"
+  },
+  "initial_view": {
+    "mode": "qgis_extent",
+    "lat": 20.779685,
+    "lng": 105.82987,
+    "zoom": 20,
+    "bounds": [
+      20.779438,
+      105.829359,
+      20.779932,
+      105.830381
+    ]
+  },
+  "planet_preset": [],
+  "sentinel_preset": [],
+  "epicollect5_preset": [],
+  "cloudflare_settings": {
+    "autodeploy": false,
+    "api_token": "cfut_pKkPDqfNmZ7Bd9Ze68Dz2O6Ie3qpRM5ngazwS1PF516ccc6e",
+    "account_id": "55c60e7ec6c563b90368e9f081434959"
+  },
+  "layer_order": [
+    "TD_10279"
+  ],
+  "layers": {
+    "TD_10279": {
+      "checked": true,
+      "search_fields": [
+        "SHBANDO",
+        "SHTHUA",
+        "DTSD",
+        "TENCHU",
+        "DIACHI",
+        "MDSD"
+      ],
+      "field_aliases": {},
+      "label": {
+        "enabled": true,
+        "fields": [],
+        "label_expression": null,
+        "is_expression": false,
+        "font_family": "Arial",
+        "font_size": 10,
+        "font_bold": false,
+        "font_italic": false,
+        "text_color": "#323232",
+        "text_opacity": 1.0,
+        "buffer_enabled": false,
+        "buffer_size": 1,
+        "buffer_color": "#fafafa",
+        "buffer_opacity": 0.85,
+        "placement": "around_point",
+        "offset_x": 0.0,
+        "offset_y": 0.0,
+        "quadrant": 4,
+        "min_scale": null,
+        "max_scale": null
+      },
+      "display": {
+        "show_btn_zoom": true,
+        "show_btn_attr": true,
+        "show_btn_label": true,
+        "show_btn_color": true,
+        "show_btn_shape": true,
+        "show_btn_edit": true,
+        "tools_collapsed": false,
+        "layer_hidden": false,
+        "enable_cluster": false,
+        "webgis_name": "",
+        "layer_min_scale": null,
+        "layer_max_scale": null
+      },
+      "image_fields": [],
+      "style": {
+        "no_fill": false,
+        "fill_color": "#f38a03",
+        "fill_opacity": 1.0,
+        "fill_pattern": "solid",
+        "stroke_color": "#232323",
+        "stroke_width": 0.5,
+        "stroke_dash": "solid",
+        "icon_emoji": "",
+        "icon_url": "",
+        "classify_field": "Đối tư",
+        "classify_colors": {
+          "UBQ": "#f38a03",
+          "V": "#73b2d8",
+          "None": "#ff7a6e",
+          "(trống)": "#e53935",
+          "NULL": "#8e24aa"
+        }
+      }
+    }
+  }
+}
